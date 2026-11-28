@@ -1,6 +1,6 @@
 cask "awsssh" do
-  version "1.0.7"
-  sha256 "25ddc3c7bbed0e4cf258513aac1c50201fc799a855a164eb2e6366d9dcea4904"
+  version "1.0.8"
+  sha256 "5890108cac8a15b32bb9fefd28d83d29a9be771cef684d14e0f5b952681dfa82"
 
   url "https://github.com/sratabix/awsssh/releases/download/v#{version}/Awsssh-#{version}.zip"
   name "Awsssh"

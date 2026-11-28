@@ -6,22 +6,22 @@ class Multidig < Formula
   on_macos do
     on_arm do
       url "https://github.com/sratabix/multidig/releases/download/v0.0.4/multidig_darwin_arm64"
-      sha256 "a7a3a14ee4aea18cf046be584438bd02d28c33b0d96be21dcb781015070f0d54"
+      sha256 "2444ab5f99adcf836e5f7a2c0873aeff1997b76908bb2bc9d7cdf6ae9a2a869f"
     end
     on_intel do
       url "https://github.com/sratabix/multidig/releases/download/v0.0.4/multidig_darwin_amd64"
-      sha256 "fda7dadc40006fb3cfbf64f0f6e937efa8660af85327fedfeaf03dd4ca4c7838"
+      sha256 "a53e6631089cf00fd3bf4453579e9e7594ccf4e7de00561f4ab97d7ac12ad1ef"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sratabix/multidig/releases/download/v0.0.4/multidig_linux_arm64"
-      sha256 "b0d46fa36c5c4ebc767a380cfce7c42c112ea4e1a682e2d76260863191a1417b"
+      sha256 "353a1181b6241afe0d91925f5bb1c07f1513374d05e9a36f664280514631f0d6"
     end
     on_intel do
       url "https://github.com/sratabix/multidig/releases/download/v0.0.4/multidig_linux_amd64"
-      sha256 "436a80a998210f16b7ed3fa16a9ea2cb010124fd8db9e4221f5afb3c484b58f2"
+      sha256 "f11f196212847c5508841f11fec70e306945a6237246ecfd78064adc3437e145"
     end
   end
 

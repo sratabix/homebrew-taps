@@ -1,6 +1,6 @@
 cask "pingmenubar" do
   version "0.0.4"
-  sha256 "07648122e5bb9e96e0fe59dfa6c1cfd80ab86345b091b80a25dbac9355b3417c"
+  sha256 "dba0fb5aab893a78b5dcc0d3fa064b0e28e3d6f538e55c69f9b2791882c7248e"
 
   url "https://github.com/sratabix/ping-menubar/releases/download/v#{version}/PingMenubar-#{version}.zip"
   name "PingMenubar"
